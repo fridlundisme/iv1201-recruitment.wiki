@@ -5,3 +5,8 @@ First off, you can take a look at https://recruitish.herokuapp.com if you never 
 
 You will need to create an account to see what the page looks like as a applicant.
 
+## Quick Navigation
+
+| About Recruitish          |
+|----------------------------|
+| [About Recruitish](Recruitish-Overview) 
