@@ -1,6 +1,6 @@
 **DEVELOPMENT** 
 
-- [Software used](Software.md)
-- [Spring MVC](Frameworks.md)
-- [Architecture](Architecture.md)
-- [Get Started](Get-Started.md)
+- [Software used](Software)
+- [Spring MVC](Frameworks)
+- [Architecture](Architecture)
+- [Get Started](Get-Started)
