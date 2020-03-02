@@ -4,6 +4,8 @@
 We used Spring MVC to lay the groundworks for our application.
 Spring MVC is a powerful tool which makes, for example, database handling very convenient.
 
+To see how our structure is set up in more detail, please go to this wiki page [Architecture](architecture)
+
 [Spring Mvc Documentation](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html)
 
 

@@ -1,7 +1,4 @@
 **DEVELOPMENT** 
 
-**Software**  
-[Software used](Software.md)
-
-**Coding Convention**
-[Spring MVC](Frameworks.md)
+- [Software used](Software.md)
+- [Spring MVC](Frameworks.md)
