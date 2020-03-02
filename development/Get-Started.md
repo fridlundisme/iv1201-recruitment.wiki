@@ -2,6 +2,18 @@ This will be a guide to how to set up your system to be able to further develop 
 
 When you have installed all of the products, move on to the [Frameworks](Frameworks) site
 
+## Accounts
+To develop this product you need to create some accounts.
+
+### Github
+You obviously need a github account if you want to have this work natively. Quite easy to fix. Please fix this.
+
+### Travis
+[Travis CI](http://travis-ci.com) is the Continuous Integration tool we use. You log in with your Github account and choose which repository to link to. In our case, it's iv1201-recruitment.git
+
+### Heroku
+An account on [Heroku](http://heroku.com) is needed to be able to access the app at all. This is a very important account. You get access to the project by us when you have an account.
+
 ## Installations
 
 These are the minimum installations needed to keep developing the product.
@@ -20,7 +32,7 @@ Because Oracle provides better information than we hope to do, we kindly ask you
 
 If you use Ubuntu distributions you can u se this command
 ```
-sudo apt-get install maven
+$ sudo apt-get install maven
 ```
 
 To install Maven on Windows you first need to visit their website https://maven.apache.org/download.cgi for the download.
@@ -34,6 +46,13 @@ Update the PATH variable by appending the Maven bin folder – %M2_HOME%\bin, so
 The commandline interface for Heroku is (almost) optional but will help your production immensly with working with pushing to heroku, using the postgresql connection to manage the database.
 
 [Heroku CLI Installation Guide](https://devcenter.heroku.com/articles/heroku-cli)
+
+To be able to access your application you need to log in to your Heroku account via the CLI.
+
+```
+$ heroku apps:login
+```
+Will open a browser where you can log in to your account.
 
 ### Postgresql
 
