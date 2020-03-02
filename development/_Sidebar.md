@@ -1,6 +1,6 @@
 **DEVELOPMENT** 
 
 - [Software used](Software)
-- [Spring MVC](Frameworks)
+- [Frameworks](Frameworks)
 - [Architecture](Architecture)
 - [Get Started](Get-Started)
