@@ -8,6 +8,15 @@ To see how our structure is set up in more detail, please go to this wiki page [
 
 [Spring Mvc Documentation](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html)
 
+## Front End Framework
+### Thymeleaf
+For the front end functionality we used Thymeleaf to bind and execute functions in the views. The `th:` and `sec:` annotations are used to bind attributes and values to the controllers. for example, the `th:object` and `th:field` attributes are used to bind an object in the model to a form in the HTML file, and the specific field in that object.
+
+Include the following code in the HTML element when creating new files.
+
+```
+<html xmlns:th="https://www.thymeleaf.org" xmlns:sec="https://www.thymeleaf.org/thymeleaf-extras-springsecurity3">
+```
 
 ## CSS
 ### Bootstrap
